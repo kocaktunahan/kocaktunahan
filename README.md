@@ -3,6 +3,7 @@
 Merhaba, ben Tunahan. Üniversite 3. sınıf öğrencisiyim. Görüntü işleme ve yapay zekâyla ilgileniyorum, boş zamanlarımda kendi projelerimi geliştiriyorum. Aşağıdaki çizimlerdeki sayılar projelerin kendi örneklerinden geliyor. Bir karta tıklayınca projesi açılıyor.
 
 <p>
+<a href="https://github.com/kocaktunahan/nesne-takibi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nesne-takibi-dark.svg"><img src="assets/nesne-takibi-light.svg" width="804" alt="Nesne Takibi (Python, OpenCV): hareketli nesneyi izler, görünmediği karelerde yerini tahmin eder"></picture></a>
 <a href="https://github.com/kocaktunahan/burnwatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/burnwatch-dark.svg"><img src="assets/burnwatch-light.svg" width="400" alt="Burnwatch (Java): hata oranı alarmının başlayacağı ve biteceği dakikayı hesaplar"></picture></a>
 <a href="https://github.com/kocaktunahan/cihaz-paneli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cihaz-paneli-dark.svg"><img src="assets/cihaz-paneli-light.svg" width="400" alt="Cihaz Paneli (Python, C): seri porttan gelen sensör verisini canlı grafikte gösterir"></picture></a>
 <a href="https://github.com/kocaktunahan/seatledger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seatledger-dark.svg"><img src="assets/seatledger-light.svg" width="400" alt="SeatLedger (Python): eşzamanlı başvurularda kontenjanı aşmayan kayıt API’si"></picture></a>
